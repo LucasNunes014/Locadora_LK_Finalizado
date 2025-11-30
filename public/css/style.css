@@ -28,7 +28,7 @@ img {
 
 /* Superinfo */
 .superinfo-bg {
-    background: linear-gradient(135deg, #1E2A33 0%, #4B5962 100%); /* Gradiente */
+    background: linear-gradient(135deg, #1E2A33 0%, #4B5962 100%);
     color: #ECECEC;
     padding: 20px 0;
 }
@@ -95,7 +95,7 @@ img {
 
 .menu-nav a:hover {
     color: #F39C12;
-    text-shadow: 1px 1px 5px rgba(255, 255, 255, 0.3); /* Efeito de luz suave */
+    text-shadow: 1px 1px 5px rgba(255, 255, 255, 0.3);
 }
 
 
@@ -174,8 +174,8 @@ img {
 }
 
 .produtos-item:hover {
-    transform: translateY(-10px); /* Efeito de flutuação */
-    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2); /* Efeito de sombra mais forte */
+    transform: translateY(-10px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
 }
 
 .produtos-item h2 {
@@ -414,14 +414,20 @@ img {
     color: #BDC3C7;
 }
 
+/* Área de cadastro e Listagem */
+
 .container-cadastro-usuarios {
   max-width: 800px;
   margin: 0 auto;
   padding: 50px;
-  background: linear-gradient(300deg, #753ba5, #3b2a49);
+  
+  
+  background: #2C3E50;
+  border: 2px solid #F39C12;
+  
   border-radius: 10px;
-  box-shadow: 5px 5px 5px 0px rgba(0, 0, 0, 0.1);
-  color: #f3ebeb;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5); /* Sombra */
+  color: #ECECEC;
   padding-bottom: 20px;
 }
 
@@ -432,6 +438,7 @@ img {
 .titulo-cadastro-usuarios {
   text-align: center;
   padding-bottom: 30px;
+  color: #F39C12;
 }
 
 /* listagem-usuarios */
@@ -449,17 +456,72 @@ img {
 }
 
 .container-listagem-usuarios {
-  background: linear-gradient(300deg, #753ba5, #3b2a49);
+  background: #2C3E50;
+  border: 1px solid #F39C12;
+  
   padding: 30px;
-  color: #fff;
+  color: #ECECEC;
   border-radius: 10px;
   padding-bottom: 20px;
   margin-bottom: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
 }
 
 .titulo-usuarios-cadastrados-listagem-usuarios {
   justify-content: center;
   display: flex;
   padding-bottom: 15px;
+  color: #F39C12; 
 }
 
+/*Área de Produtos */
+
+.container-cadastro-produtos {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 50px;
+  
+  /* Fundo Escuro e Borda Amarela */
+  background: #2C3E50;
+  border: 2px solid #F39C12;
+  
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+  color: #ECECEC;
+  padding-bottom: 20px;
+}
+
+.titulo-cadastro-produtos {
+  text-align: center;
+  padding-bottom: 30px;
+  color: #F39C12; /* Título Amarelo */
+}
+
+/* Listagem de Produtos */
+
+.container-listagem-produtos {
+  /* Fundo Escuro e Borda Amarela */
+  background: #2C3E50;
+  border: 1px solid #F39C12;
+  
+  padding: 30px;
+  color: #ECECEC;
+  border-radius: 10px;
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.titulo-listagem-produtos {
+  justify-content: center;
+  display: flex;
+  padding-bottom: 15px;
+  color: #F39C12; /* Título Amarelo */
+}
+
+/* Ajuste para botões na área de produtos ficarem alinhados */
+.botoes-produtos {
+  padding-top: 30px;
+  display: flex;
+  justify-content: center;
+}

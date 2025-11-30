@@ -1,18 +1,18 @@
 <div class="container-dashboard">
   <h1 class="titulo-dashboard">Dashboard</h1>
-    <br>
+  <br>
   <div class="botoes-relatorio-dashboard">
     <input class="btn btn btn-outline-warning" type="submit" value="Relatório produtos" onclick="window.location.href='/produtos/relatorio';">
     <input class="btn btn btn-outline-warning" type="submit" value="Relatório usuarios" onclick="window.location.href='/usuarios/relatorio';">
     <input class="btn btn btn-outline-warning" type="submit" value="Relatório vendas" onclick="window.location.href='/vendas/relatorio';">
     <br>
-    <br>  
+    <br>
 
   </div>
   <table class="table table-striped table-dark">
     <thead class="thead-dark">
       <tr>
-        <th scope="col">Dia</th>  
+        <th scope="col">Dia</th>
         <th scope="col">Produtos cadastrados</th>
         <th scope="col">Vendas</th>
         <th scope="col">Clientes cadastrados</th>

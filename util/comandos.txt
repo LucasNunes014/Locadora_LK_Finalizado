@@ -1,7 +1,7 @@
 Criar uma pasta para o projeto e rodar no CMD:
 
 # Inicia o o Composer:
-    compposer init
+    composer init
 
 #Preencher os dados solicitados
 
